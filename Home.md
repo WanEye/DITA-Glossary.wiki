@@ -23,5 +23,9 @@ Sample input file
 `glossary.dita`
 Output file, result from input.csv
 
+`out/topic-pdf/glossary.pdf`
+PDF output from `glossary.dita` and DITA Open Toolkit.
+
+
 
 
