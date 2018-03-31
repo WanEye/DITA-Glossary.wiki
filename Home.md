@@ -1,0 +1,27 @@
+# DITA glossary converter
+
+The present utility converts an input file into a DITA <glossgroup> file in the following way.
+
+* Sorts on glossterm
+* Optionally puts an acronym between glossAcronym tags.
+
+## Use case: Create and maintain a sorted glossary
+You can maintain glossaries in a spreadsheet and use this utility to create a glossgroup file. From this glossgroup file, your DITA toolkit generates a **sorted** glossary.
+
+## Input
+Format: Flat text file
+Number of fields: 2 or 3
+Field separator: Pipe character |
+
+## Files
+`glossaryCreate.pl`
+Perl code
+
+`input.csv`
+Sample input file
+
+`glossary.dita`
+Output file, result from input.csv
+
+
+
