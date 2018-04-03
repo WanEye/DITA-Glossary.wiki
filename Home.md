@@ -23,6 +23,12 @@ Sample input file
 `glossary.dita`
 Output file, result from input.csv
 
+`io_diagram.jpg`
+input-output diagram
+
+`glossaryScriptPS.jpg`
+Jackson program structure diagram
+
 `out/topic-pdf/glossary.pdf`
 PDF output from `glossary.dita` and DITA Open Toolkit.
 
