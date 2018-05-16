@@ -2,11 +2,11 @@
 
 The present utility converts an input file into a DITA <glossgroup> file in the following way.
 
-* Sorts on glossterm
-* Optionally puts an acronym between glossAcronym tags.
+* Sorts on glossterm.
+* Puts an acronym between glossAcronym tags if you have an acronym.
 
 ## Use case: Create and maintain a sorted glossary
-You can maintain glossaries in a spreadsheet and use this utility to create a glossgroup file. From this glossgroup file, your DITA toolkit generates a **sorted** glossary.
+Maintain glossaries in a spreadsheet. Then, use this utility to create a glossgroup file. From this glossgroup file, your DITA toolkit generates a **sorted** glossary.
 
 ## Input
 Format: Flat text file
@@ -31,7 +31,6 @@ Jackson program structure diagram
 
 `out/topic-pdf/glossary.pdf`
 PDF output from `glossary.dita` and DITA Open Toolkit.
-
 
 
 
