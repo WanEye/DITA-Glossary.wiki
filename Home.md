@@ -9,9 +9,12 @@ The present utility converts an input file into a DITA <glossgroup> file in the 
 Maintain glossaries in a spreadsheet. Then, use this utility to create a glossgroup file. From this glossgroup file, your DITA toolkit generates a **sorted** glossary.
 
 ## Input
-Format: Flat text file
-Number of fields: 2 or 3
-Field separator: Pipe character |
+* Format: Flat text file
+* Number of fields: 2 or 3
+* Field separator: Pipe character |
+### Example
+* > silicium|Chemical element with symbol Si and atomic number 14. It is a hard and brittle crystalline solid with a blue-grey metallic lustre; and it is a tetravalent metalloid and semiconductor. Also: silicon.|Si
+* > silicone|Polymers that include any inert, synthetic compound of repeating units of siloxane, a chain of alternating silicon atoms and oxygen atoms.|
 
 ## Files
 `glossaryCreate.pl`
@@ -31,6 +34,4 @@ Jackson program structure diagram
 
 `out/topic-pdf/glossary.pdf`
 PDF output from `glossary.dita` and DITA Open Toolkit.
-
-
 
